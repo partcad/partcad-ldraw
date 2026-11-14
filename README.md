@@ -879,7 +879,7 @@ everything that failed without re-fetching what did not.
 
 ## Requirements
 
-Requires PartCAD 0.10.21 or newer (`partcad: ">=0.10.21"` in `partcad.yaml`):
+Requires PartCAD 0.10.23 or newer (`partcad: ">=0.10.23"` in `partcad.yaml`):
 the first release that knows `type: enrich`, which ABS and Polycarbonate are
 (see [Colours](#colours)). Older floors were 0.8.280, the first release that
 converts LDraw's colour codes by the colours here, and 0.8.174, the first whose

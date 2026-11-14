@@ -14,7 +14,7 @@ desc: |
   is vendored.
 url: https://library.ldraw.org/
 
-# Requires 0.10.21, the first PartCAD release with partcad/partcad's
+# Requires 0.10.23, the first PartCAD release with partcad/partcad's
 # parametric-materials change: ABS and Polycarbonate below are each a
 # 'type: enrich' of the standard plastics catalogue's, answering to LDraw ids of
 # their own, and that catalogue requires the release too. An older PartCAD does
@@ -29,7 +29,7 @@ url: https://library.ldraw.org/
 # for a shortcut whose part's port is the shortcut's turned about its axis, and
 # reads the plugin's own CACHE_VERSION, so this package states no
 # 'cacheVersion' of its own.
-partcad: ">=0.10.21"
+partcad: ">=0.10.23"
 
 docs:
   name: LDraw for PartCAD
